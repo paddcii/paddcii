@@ -117,7 +117,7 @@ I'm an **Informatics Engineering student** with an interest in technology, troub
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=paddcii&hide_border=true" alt="GitHub Streak"/>
 </p>
 
----
+--- 
 
 ### 💭 Currently Learning
 
